@@ -1,0 +1,8 @@
+   1 git status                                                  
+   2 git add testing.py                                                                                                       
+   3 git rm --cached testing.py                                                                                   
+   4 git commit -m "added testing files"                                                                                                                           
+   5 ls                                                                                                            
+   6 git restore testing.py
+   7 git pushgit remote add origin https://github.com/kaloladhyey/github-for-devops-workshop.git
+  
